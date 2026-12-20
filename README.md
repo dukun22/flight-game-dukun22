@@ -1,6 +1,8 @@
 # Canyon Ace — Ring Run
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-best--flight--game-ffb340)](https://make.fun)
+![make.fun](https://make.fun/badge/best-flight-game-20261219-1200.svg)
+![rank](https://make.fun/badge/best-flight-game-20261219-1200/dukun22/flight-game-dukun22/rank.svg)
+![reward](https://make.fun/badge/best-flight-game-20261219-1200/dukun22/flight-game-dukun22/reward.svg)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Playable in browser](https://img.shields.io/badge/playable-static%20files-blue)](https://github.com/dukun22/flight-game-dukun22)
 
