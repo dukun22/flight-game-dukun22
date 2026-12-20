@@ -1,0 +1,27 @@
+Canyon Ace — Ring Run: screenshot transcripts (1280x480 JPEG each,
+deterministic ?shot=N renders of the real game, headless Chromium)
+
+1-canyon-sunset.jpg (?shot=1, cover)
+Ember Canyon at sunset, chase view. Large red-and-cream racer banked left in
+the foreground, gold ring 6 ahead right of centre with rings 7-9 beyond,
+canyon walls and a river below. In-scene title "CANYON ACE — RING RUN".
+HUD: ALT 2850 FT, SPEED 168 KT, HDG 087 DEG, rings 5/12, score 4,850,
+combo x3, time 1:11, course map, fuel/hull/throttle, tower radio.
+
+2-caldera-cockpit.jpg (?shot=2)
+Caldera Lake cockpit view. Lit instrument panel: ALT FT 3420, SPEED KT 142,
+HDG DEG 214, FUEL 76%, tower radio stack 118.70, warning lamps, yoke and
+throttle lever. Volcano with lava streaks and smoke over the lake ahead,
+gold ring 2 centred, HUD ALT/SPEED/HDG readouts, rings 1/13, score 3,900.
+
+3-whiteout-dive.jpg (?shot=3)
+Whiteout Ridge snow-storm dive. Racer in a steep bank diving toward the
+green bonus ring 5, snow particles, pine trees and snowy peaks below.
+HUD: ALT 1980 FT, SPEED 196 KT, HDG 318 DEG, rings 4/14, score 7,260,
+combo x4, hull 88%.
+
+4-moonlit-runway.jpg (?shot=4)
+Moonlit Shoreline night approach. Racer left of frame, runway 27 with edge
+lights, threshold bars and centreline ahead right, gold ring 6 over the
+strip, moon and sea to the left. HUD: ALT 640 FT, SPEED 118 KT, HDG 270 DEG,
+rings 5/12, score 8,940, combo x5.
